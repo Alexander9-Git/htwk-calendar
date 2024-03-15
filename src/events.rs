@@ -1,5 +1,6 @@
 use crate::prelude::*;
 use axum::extract::{Path, Query, State};
+use chrono::Datelike;
 use htmlize::unescape;
 use std::{
 	fmt::Display,
@@ -106,7 +107,7 @@ pub async fn events(url: &str) -> color_eyre::Result<Vec<Event>> {
 				};
 
 				let date = Date::from_iso_week_date(
-					(2023 + year_offset) as i32,
+					chrono::Utc::now().year() + year_offset as i32,
 					week as u8,
 					event.weekday,
 				)
