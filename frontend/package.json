@@ -18,7 +18,7 @@
     "@fullcalendar/luxon3": "^6.1.9",
     "@fullcalendar/react": "^6.1.9",
     "@fullcalendar/scrollgrid": "^6.1.9",
-    "astro": "^3.2.2",
+    "astro": "^3.6.5",
     "fullcalendar": "^6.1.9",
     "lucide-preact": "^0.282.0",
     "preact": "^10.18.1",
